@@ -6,7 +6,7 @@ class newDriverSetup:
     # shared driver instance
     driver = None
 
-    @classmethod
+    @classmethod1
     def init_driver(cls):
         """Start Appium driver with capabilities."""
         options = UiAutomator2Options()
@@ -24,17 +24,17 @@ class newDriverSetup:
         print("Driver started")
         return cls.driver
 
-    @classmethod
+    @classmethod2
     def get_driver(cls):
         """Return the shared driver (start it if needed)."""
         if cls.driver is None:
             cls.init_driver()
         return cls.driver
 
-    @classmethod
+    @classmethod3
     def quit_driver(cls):
         """Quit Appium driver."""
         if cls.driver is not None:
             cls.driver.quit()
             cls.driver = None
-            print("Driver closed")
+            print("Driver closed!!!")
