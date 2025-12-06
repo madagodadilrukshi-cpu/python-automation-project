@@ -2,7 +2,7 @@ from appium import webdriver
 from appium.options.android import UiAutomator2Options
 
 
-class DriverSetup:
+class newDriverSetup:
     # shared driver instance
     driver = None
 
